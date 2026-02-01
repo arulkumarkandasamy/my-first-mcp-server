@@ -1,0 +1,9 @@
+{
+  "ignore_configs": [
+    {
+      "filename": "package-lock.json",
+      "checksum": "29a0e0cb44c513b429cfea33a73c11946db6f4b926ad3f12a2c5840d082badeb",
+      "ignore_detectors": ["filecontent"]
+    }
+  ]
+}
